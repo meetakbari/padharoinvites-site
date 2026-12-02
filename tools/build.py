@@ -8,12 +8,12 @@ UPDATED = "2 December 2026"
 
 CO = {
     "entity": "KwikReach Solutions",
-    "phone": "+91 83202 58961",
-    "tel": "+918320258961",
-    "wa": "https://wa.me/918320258961",
+    "phone": "+91 83472 00125",
+    "tel": "+918347200125",
+    "wa": "https://wa.me/918347200125",
     "email": "kwikreach.solutions@gmail.com",
     "city": "Ahmedabad, Gujarat, India",
-    "address": "B/201, Sanskrut Residency, Near Suryanagar, Nikol, Ahmedabad, Gujarat 382350, India",
+    "address": "Nikol, Ahmedabad, India - 382350",
     "hours": "Monday to Saturday, 10:00 AM to 7:00 PM IST",
 }
 
@@ -213,7 +213,7 @@ jsonld = {
     {"@type": "Organization", "name": "Padharo Invites", "url": DOMAIN, "logo": DOMAIN + "/assets/favicon-192.png",
      "parentOrganization": {"@type": "Organization", "name": CO["entity"]},
      "email": CO["email"], "telephone": CO["tel"],
-     "address": {"@type": "PostalAddress", "streetAddress": "B/201, Sanskrut Residency, Near Suryanagar, Nikol", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "postalCode": "382350", "addressCountry": "IN"}},
+     "address": {"@type": "PostalAddress", "streetAddress": "Nikol", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "postalCode": "382350", "addressCountry": "IN"}},
     {"@type": "SoftwareApplication", "name": "Padharo Invites", "operatingSystem": "Android, iOS",
      "applicationCategory": "LifestyleApplication",
      "description": "Send event invites on WhatsApp, collect RSVPs and manage guests, rooms, food and money for weddings and family events."}
@@ -225,7 +225,7 @@ home = f'''
     <div>
       <span class="eyebrow"><span class="dot"></span>Android and iOS apps launching soon</span>
       <h1>Invite everyone. <em>Welcome</em> every guest.</h1>
-      <p class="lead">Padharo Invites is one simple app for weddings and family events. Send invites on WhatsApp, collect RSVPs in a tap, and manage guests, rooms, food and money in one place. No spreadsheets.</p>
+      <p class="lead">Send WhatsApp invites in one tap. Manage RSVPs, guests and expenses for weddings, family and business events. No spreadsheets, Only one App.</p>
       <div class="hero-actions">
         <a class="btn" href="#apps">Get notified at launch</a>
         <a class="btn btn-ghost" href="#features">See all features</a>
