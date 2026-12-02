@@ -7,7 +7,7 @@ DOMAIN = "https://padharoinvites.in"
 UPDATED = "2 December 2026"
 
 CO = {
-    "entity": "Kwikreach Solutions",
+    "entity": "KwikReach Solutions",
     "phone": "+91 83202 58961",
     "tel": "+918320258961",
     "wa": "https://wa.me/918320258961",
@@ -588,7 +588,7 @@ contact = f'''<div class="wrap">
   </div>
 </div>'''
 page("/contact/", "Contact us | Padharo Invites",
-     "Contact Padharo Invites by WhatsApp, phone or email. Padharo Invites is a product of Kwikreach Solutions, Nikol, Ahmedabad, Gujarat, India.",
+     "Contact Padharo Invites by WhatsApp, phone or email. Padharo Invites is a product of KwikReach Solutions, Nikol, Ahmedabad, Gujarat, India.",
      contact, current="/contact/")
 
 # ---------------------------------------------------------------- 404
