@@ -4,16 +4,16 @@ import os, json
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 DOMAIN = "https://padharoinvites.in"
-UPDATED = "26 November 2026"
+UPDATED = "2 December 2026"
 
 CO = {
-    "entity": "KwikReach Solutions",
-    "phone": "+91 83472 00125",
-    "tel": "+918347200125",
-    "wa": "https://wa.me/918347200125",
+    "entity": "Kwikreach Solutions",
+    "phone": "+91 83202 58961",
+    "tel": "+918320258961",
+    "wa": "https://wa.me/918320258961",
     "email": "kwikreach.solutions@gmail.com",
     "city": "Ahmedabad, Gujarat, India",
-    "address": "Ahmedabad, Gujarat 380015, India",
+    "address": "B/201, Sanskrut Residency, Near Suryanagar, Nikol, Ahmedabad, Gujarat 382350, India",
     "hours": "Monday to Saturday, 10:00 AM to 7:00 PM IST",
 }
 
@@ -104,7 +104,7 @@ FOOTER = f'''<footer class="site-footer">
           <li><a href="tel:{CO["tel"]}">{CO["phone"]}</a></li>
           <li><a href="mailto:{CO["email"]}">{CO["email"]}</a></li>
           <li><a href="{CO["wa"]}" rel="noopener">Chat on WhatsApp</a></li>
-          <li>{CO["city"]}</li>
+          <li>{CO["address"]}</li>
         </ul>
       </div>
     </div>
@@ -213,7 +213,7 @@ jsonld = {
     {"@type": "Organization", "name": "Padharo Invites", "url": DOMAIN, "logo": DOMAIN + "/assets/favicon-192.png",
      "parentOrganization": {"@type": "Organization", "name": CO["entity"]},
      "email": CO["email"], "telephone": CO["tel"],
-     "address": {"@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "postalCode": "380015", "addressCountry": "IN"}},
+     "address": {"@type": "PostalAddress", "streetAddress": "B/201, Sanskrut Residency, Near Suryanagar, Nikol", "addressLocality": "Ahmedabad", "addressRegion": "Gujarat", "postalCode": "382350", "addressCountry": "IN"}},
     {"@type": "SoftwareApplication", "name": "Padharo Invites", "operatingSystem": "Android, iOS",
      "applicationCategory": "LifestyleApplication",
      "description": "Send event invites on WhatsApp, collect RSVPs and manage guests, rooms, food and money for weddings and family events."}
@@ -442,7 +442,8 @@ def legal(path, title, h1, intro, sections, current=""):
     page(path, title, intro, body, current)
 
 contact_block = f'''<div class="table-scroll"><table>
-<tr><th>Business</th><td>Padharo Invites, a product of {CO["entity"]}</td></tr>
+<tr><th>Legal entity</th><td>{CO["entity"]} (operator of Padharo Invites)</td></tr>
+<tr><th>Brand</th><td>Padharo Invites, a product of {CO["entity"]}</td></tr>
 <tr><th>Address</th><td>{CO["address"]}</td></tr>
 <tr><th>Email</th><td><a href="mailto:{CO["email"]}">{CO["email"]}</a></td></tr>
 <tr><th>Phone and WhatsApp</th><td><a href="tel:{CO["tel"]}">{CO["phone"]}</a></td></tr>
@@ -451,7 +452,7 @@ contact_block = f'''<div class="table-scroll"><table>
 
 # ---------------------------------------------------------------- PRIVACY
 privacy = [
- ("who", "Who we are", f'''<p>Padharo Invites (“Padharo”, “we”, “us”) is a mobile app and website for sending event invitations and managing events such as weddings, engagements, baby showers and birthdays. Padharo is a product of <strong>{CO["entity"]}</strong>, {CO["address"]}.</p>
+ ("who", "Who we are", f'''<p>Padharo Invites (“Padharo”, “we”, “us”) is a mobile app and website for sending event invitations and managing events such as weddings, engagements, baby showers and birthdays. Padharo is a product of, and is owned and operated by, <strong>{CO["entity"]}</strong>, {CO["address"]}. {CO["entity"]} is the data fiduciary responsible for your personal data under this policy.</p>
 <p>This policy explains what personal data we collect through the Padharo app, the website at padharoinvites.in, and the WhatsApp messages sent through Padharo, how we use it, and the choices you have. It is written to meet the Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000 of India.</p>'''),
  ("roles", "Hosts and guests", '''<p>Padharo has two kinds of people:</p>
 <ul><li><strong>Hosts</strong> are people who create an account and plan an event, along with the family members they invite to help (Admins, Helpers and Viewers).</li>
@@ -511,7 +512,7 @@ legal("/privacy-policy/", "Privacy Policy | Padharo Invites", "Privacy Policy",
 
 # ---------------------------------------------------------------- TERMS
 terms = [
- ("accept", "About these terms", f'''<p>These terms are an agreement between you and <strong>{CO["entity"]}</strong> (“we”, “us”), the maker of Padharo Invites (“Padharo”). They apply when you use the Padharo app, the website padharoinvites.in, or messages sent through Padharo. By creating an account or using Padharo, you agree to these terms and to our <a href="/privacy-policy/">Privacy Policy</a>.</p>'''),
+ ("accept", "About these terms", f'''<p>These terms are an agreement between you and <strong>{CO["entity"]}</strong> (“we”, “us”), {CO["address"]}, the legal entity that owns and operates Padharo Invites (“Padharo”). They apply when you use the Padharo app, the website padharoinvites.in, or messages sent through Padharo. By creating an account or using Padharo, you agree to these terms and to our <a href="/privacy-policy/">Privacy Policy</a>.</p>'''),
  ("service", "What Padharo does", '''<p>Padharo helps you plan events and invite guests. It lets you build a guest list, send invitations and reminders on WhatsApp, collect RSVPs, and manage functions, rooms, food, money, gifts and your planning team. Some features depend on your event type and plan.</p>
 <p>The Android and iOS apps are launching soon. Features may change as we improve the service.</p>'''),
  ("account", "Your account", '''<ul><li>You must be at least 18 years old and give a mobile number you own.</li>
@@ -579,7 +580,7 @@ contact = f'''<div class="wrap">
   </div>
   <div class="prose" style="margin-top:24px">
     <h2>Business details</h2>
-    <p>Padharo Invites is a product of <strong>{CO["entity"]}</strong>, based in {CO["city"]}.</p>
+    <p>Padharo Invites is a product of <strong>{CO["entity"]}</strong>, the legal entity that owns and operates the Padharo Invites app and this website.</p><p>Registered address: {CO["address"]}</p>
     <h2>Privacy and data requests</h2>
     <p>For privacy questions, complaints or deletion requests, write to <a href="mailto:{CO["email"]}">{CO["email"]}</a>. See our <a href="/privacy-policy/">Privacy Policy</a> and <a href="/data-deletion/">data deletion instructions</a>.</p>
     <h2>Got an invite you didn’t expect?</h2>
@@ -587,7 +588,7 @@ contact = f'''<div class="wrap">
   </div>
 </div>'''
 page("/contact/", "Contact us | Padharo Invites",
-     "Contact Padharo Invites by WhatsApp, phone or email. Padharo Invites is a product of KwikReach Solutions, Ahmedabad, Gujarat, India.",
+     "Contact Padharo Invites by WhatsApp, phone or email. Padharo Invites is a product of Kwikreach Solutions, Nikol, Ahmedabad, Gujarat, India.",
      contact, current="/contact/")
 
 # ---------------------------------------------------------------- 404
